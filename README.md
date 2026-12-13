@@ -17,18 +17,20 @@ kalır, kimse görmez.
 
 ### İlk sohbet (20-30 dakika)
 1. [claude.ai](https://claude.ai) adresinde kendi hesabınla oturum aç ve **yeni sohbet** başlat.
-2. [`prompts/kazanim-haritasi.md`](prompts/kazanim-haritasi.md) dosyasını indir ve sohbete
-   **ekle** (📎 ataş simgesi).
-3. [`prompts/yks-pusula-prompt.md`](prompts/yks-pusula-prompt.md) dosyasını aç. İki çizgi
+2. [`prompts/tek-parca-prompt.md`](prompts/tek-parca-prompt.md) dosyasını aç. İki çizgi
    (`---`) arasındaki metnin tamamını kopyala, sohbete yapıştır ve gönder.
-4. Soruları cevapla. İstemediğin soruyu "geç" diyerek atlayabilirsin.
-5. Son 2-3 denemenin sonuç kâğıdını hazır tut. Fotoğrafını da gönderebilirsin.
-6. Sonunda özetini PDF olarak kaydet.
+3. Soruları cevapla. İstemediğin soruyu "geç" diyerek atlayabilirsin.
+4. Son 2-3 denemenin sonuç kâğıdını hazır tut. Fotoğrafını da gönderebilirsin.
+5. Sonunda özetini PDF olarak kaydet.
 
 ### Sonraki sohbetler (her yeni denemeden sonra)
-1. Yeni sohbet aç, `kazanim-haritasi.md` dosyasını yine ekle ve promptu yine yapıştır.
+1. Yeni sohbet aç ve promptu yine yapıştır.
 2. Hemen ardından son özetindeki **`=== YKS PUSULA DEVAM ===`** bloğunu yapıştır.
 3. Yeni deneme sonucunu ver. Kazanımların güncellenir ve yeni özetini alırsın.
+
+> **Daha ayrıntılı sürüm:** [`yks-pusula-prompt.md`](prompts/yks-pusula-prompt.md) ve
+> konu listelerini içeren [`kazanim-haritasi.md`](prompts/kazanim-haritasi.md) birlikte
+> kullanılır (dosyayı sohbete ekleyip promptu yapıştırırsın).
 
 ## İpuçları
 
